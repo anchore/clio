@@ -3,9 +3,9 @@ module github.com/anchore/clio
 go 1.26.0
 
 require (
-	github.com/anchore/fangs v0.1.1
-	github.com/anchore/go-homedir v0.1.1
-	github.com/anchore/go-logger v0.2.0
+	github.com/anchore/fangs v0.1.2-0.20261204223424-325db5900aaa
+	github.com/anchore/go-homedir v0.1.2-0.20261204170512-8c568b2f6d99
+	github.com/anchore/go-logger v0.2.1-0.20261204155407-481faedb4e3e
 	github.com/google/go-cmp v0.7.0
 	github.com/gookit/color v1.6.3
 	github.com/iancoleman/strcase v0.3.0
